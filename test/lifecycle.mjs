@@ -254,10 +254,10 @@ try {
   const poolRoot = join(targetA, '.claude', 'skills-disabled');
   const skillDirs = readdirSync(skillsRoot, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name);
   const poolDirs = readdirSync(poolRoot, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name);
-  ok('95 active skill dirs (matches SKILL-SOURCES.md)', skillDirs.length === 95, `got ${skillDirs.length}`);
+  ok('96 active skill dirs (matches SKILL-SOURCES.md)', skillDirs.length === 96, `got ${skillDirs.length}`);
   ok('13 pool dirs (matches SKILL-SOURCES.md)', poolDirs.length === 13, `got ${poolDirs.length}`);
   const manifest = readFileSync(join(ROOT, 'SKILL-SOURCES.md'), 'utf8'); // root = manifest with real numbers; target ships the MEASURE template
-  ok('manifest (root) declares Active total: 95', manifest.includes('Active total: **95 skill dirs**'));
+  ok('manifest (root) declares Active total: 96', manifest.includes('Active total: **96 skill dirs**'));
   ok('manifest (root) declares pool: 13', manifest.includes('pool: **13 dirs**'));
   ok('manifest (target) is the MEASURE template', readFileSync(join(targetA, 'SKILL-SOURCES.md'), 'utf8').includes('MEASURE'));
   const missingSkillMd = skillDirs.filter((d) => !existsSync(join(skillsRoot, d, 'SKILL.md')));

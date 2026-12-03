@@ -33,6 +33,20 @@ A hidden `.engineering-kit` marker records which kit version generated the scaff
 
 These are process helpers, not new required gates. A project still owns the decision to enable domain roles, code intelligence tooling, or local experiment sandboxes.
 
+## Optional add-ons included from v0.6.0
+
+- `docs/ai-context/FEATURE_MAP.md` — behavior map for verification
+- `docs/ai-context/VERIFICATION_HARNESS.md` — real-artifact evidence standard
+- `docs/ai-context/CORRECT_REFLECT_LOOP.md` — repeated-failure-to-enforcement loop
+- `docs/ai-context/SKILL_EVAL.md` — baseline vs treatment rules
+- `docs/ai-context/EXPLAIN_THE_NUMBER.md` — metric provenance rules
+- `docs/ai-context/ROLE_MODEL_ROUTING.md` — work lanes and hardware/model sequencing
+- `scripts/evaluation/correct_reflect_scan.py`
+- `scripts/evaluation/skill_eval_harness.py`
+- `scripts/evaluation/check_metric_evidence.py`
+- `docs/agents/domain-role-pack.md` now includes an optional `gardener` role
+- `.claude/skills/verification-first/` — generic artifact-backed verification skill
+
 ## After init
 
 ```bash

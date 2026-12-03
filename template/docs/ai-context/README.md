@@ -23,6 +23,12 @@ SOURCE OF TRUTH for one domain — docs contradict code ⇒ code is right, docs 
 | PROMPT_TEMPLATES.md | Reusable templates |
 | EVALUATION_GUIDE.md | Evidence notebook pattern and reproducible evaluation rules |
 | EXPERIMENT_ISOLATION.md | Experiment sandboxes, env-driven roots, and source-data immutability |
+| FEATURE_MAP.md | Domain behavior map used by verification |
+| VERIFICATION_HARNESS.md | Evidence standard for behavior-facing changes |
+| CORRECT_REFLECT_LOOP.md | Failure-to-enforcement loop |
+| SKILL_EVAL.md | Baseline vs treatment evaluation rules |
+| EXPLAIN_THE_NUMBER.md | Metric provenance and run-count rules |
+| ROLE_MODEL_ROUTING.md | Work lanes and hardware/model sequencing |
 
 ## Starter files (fill them in — placeholders on purpose)
 

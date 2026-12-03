@@ -119,6 +119,9 @@ For every **non-trivial** request (code/config/docs/skill changes, or ≥3 files
 7. **Never commit secrets.** `.env`, `.env.*`, credential files — gitignored. Never quote values.
 8. **Never commit build output / dependencies / runtime data.**
 9. **No implicit commit/push** — only when the owner explicitly asks in the current turn (see Workflow Contract step 5). Push/PR/merge ≠ commit permission: if changes are uncommitted, ask first.
+10. **Repeated agent failure must move to enforcement**, not stay prose-only — see `docs/ai-context/CORRECT_REFLECT_LOOP.md`.
+11. **Every reported metric needs provenance**, run count, and `generated_at` — see `docs/ai-context/EXPLAIN_THE_NUMBER.md`.
+12. **Every skill/prompt/workflow change needs baseline vs treatment evidence** when it affects behavior — see `docs/ai-context/SKILL_EVAL.md`.
 
 ---
 
@@ -133,6 +136,11 @@ For every **non-trivial** request (code/config/docs/skill changes, or ≥3 files
 | backend/tests or pytest config | `docs/ai-context/TESTING_GUIDE.md` | ✔ |
 | `docs/tickets/` or `docs/specs/` | `docs/agents/issue-tracker-local.md` (state = filename rename) | ✔ |
 | repo structure, adding/removing apps | `docs/ai-context/MODULE_MAP.md` | ✔ |
+| behavior-facing change | `docs/ai-context/FEATURE_MAP.md` + `docs/ai-context/VERIFICATION_HARNESS.md` | ✔ |
+| repeated agent failure/trap | `docs/ai-context/CORRECT_REFLECT_LOOP.md` | ✔ |
+| skill/prompt/workflow change | `docs/ai-context/SKILL_EVAL.md` | ✔ |
+| reporting metrics/benchmarks | `docs/ai-context/EXPLAIN_THE_NUMBER.md` | ✔ |
+| assigning work by role/model lane | `docs/ai-context/ROLE_MODEL_ROUTING.md` | ✔ |
 | `HOW_TO_RUN.txt`, `.env*` | Standing Rules 7 | ✔ |
 | add/change gates, claims | `kit.config.json` (+ `kit.config.schema.json`) | ✔ |
 | CI/test/ORM traps | `docs/ai-context/KNOWN_TRAPS.md` | — |
