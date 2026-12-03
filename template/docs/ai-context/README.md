@@ -21,6 +21,8 @@ SOURCE OF TRUTH for one domain — docs contradict code ⇒ code is right, docs 
 | UI_UX_RULES.md | Component conventions |
 | BEHAVIORAL_GUIDELINES.md | Principles + skill/agent selection |
 | PROMPT_TEMPLATES.md | Reusable templates |
+| EVALUATION_GUIDE.md | Evidence notebook pattern and reproducible evaluation rules |
+| EXPERIMENT_ISOLATION.md | Experiment sandboxes, env-driven roots, and source-data immutability |
 
 ## Starter files (fill them in — placeholders on purpose)
 

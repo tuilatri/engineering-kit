@@ -59,6 +59,31 @@ Plan threshold is deliberately narrow:
 - non-trivial changes, changes across 3+ files, or changes spanning multiple components: plan required
 - when in doubt: plan first
 
+# Activation Report (required for non-trivial tasks)
+
+For every non-trivial implementation task, before executing changes, the agent
+must print a short activation block proving resources were actually selected.
+
+Questions, read-only inspections, and pure reports do not require this block.
+
+Required format:
+
+```text
+📌 Activation Report
+- Rules: [loaded rule/contract files, or N/A]
+- Agent: [role name, e.g. backend engineer, QA reviewer, orchestrator]
+- Skills: [skills actually loaded, or N/A]
+- Workflow: [plan/debug/enhance/verify workflow used, or N/A]
+- Artifacts: implementation_plan.md ✅/⬜ | task.md ✅/⬜
+```
+
+Rules:
+
+1. This block is short; it is not a substitute for planning or verification.
+2. If a resource is not applicable, write `N/A`, not a guessed name.
+3. The agent must not claim a loaded skill/rule that was not actually consulted.
+4. If a plan is required by the Plan Quality Gate, artifacts must show the plan files.
+
 # Workflow Contract (owner-approved pattern)
 
 For every **non-trivial** request (code/config/docs/skill changes, or ≥3 files), follow this loop:
@@ -77,8 +102,9 @@ For every **non-trivial** request (code/config/docs/skill changes, or ≥3 files
 - Subject ≤ 72 chars, English
 
 # Language
-- Chat with the user: {{CHAT_LANGUAGE}}
-- Code, identifiers, technical docs: English
+- Owner-facing chat and explanations: {{CHAT_LANGUAGE}}
+- Code, identifiers, technical docs, commands, paths, commit subjects: English
+- Process rules may be localized to the owner language when the project prefers it, but technical accuracy and English commands/paths must not be weakened.
 
 ---
 
