@@ -18,6 +18,19 @@ coverage/
 __pycache__/
 *.pyc
 
+# Python virtual environments
+.venv/
+venv/
+
+# Jupyter local state and rendered evidence outputs
+.ipynb_checkpoints/
+evaluation/rendered/
+
+# Optional experiment/model sandboxes — enable only if your project uses them
+# data_experiments/
+# models/
+# mlruns/
+
 # Runtime data
 storage/
 *.sqlite3

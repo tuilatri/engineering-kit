@@ -23,6 +23,15 @@ Dev mode: `node <this-repo>/src/init.mjs my-new-project --yes`.
 
 A hidden `.engineering-kit` marker records which kit version generated the scaffold.
 
+## Optional add-ons included from v0.5.0
+
+- `docs/ai-context/EVALUATION_GUIDE.md` — executable evidence notebook pattern
+- `docs/agents/domain-role-pack.md` — optional domain role cards
+- `template/AGENTS.md` — Plan Quality Gate and optional Code Intelligence Safety block
+- `template/gitignore` — Python venv, Jupyter, rendered evidence, and optional experiment sandbox patterns
+
+These are process helpers, not new required gates. A project still owns the decision to enable domain roles, code intelligence tooling, or local experiment sandboxes.
+
 ## After init
 
 ```bash

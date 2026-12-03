@@ -39,6 +39,26 @@
 
 Tick `[x]` as each task finishes, not in one batch at the end. Rename the folder to `_done` when the last task verifies green, or to `_cancelled` when the owner stops it.
 
+# Plan Quality Gate (mandatory for every plan)
+
+A plan is not complete unless it includes all three items below.
+
+1. **At least three independent evaluation angles** relevant to the project:
+   - data/process angle when data, persistence, limits, or async work is involved
+   - implementation/domain angle for the code path actually being changed
+   - verification/risk angle for failure modes and rollback
+   Replace the angle names with your project's real disciplines, but keep the count at three or more.
+
+2. **At least three blindspots or hard edge cases** that could break during real execution.
+
+3. **An explicit mitigation strategy** for each blindspot listed above.
+
+Plan threshold is deliberately narrow:
+
+- questions, read-only inspections, reports, and clearly labelled one-line fixes: no plan required
+- non-trivial changes, changes across 3+ files, or changes spanning multiple components: plan required
+- when in doubt: plan first
+
 # Workflow Contract (owner-approved pattern)
 
 For every **non-trivial** request (code/config/docs/skill changes, or ≥3 files), follow this loop:
@@ -47,8 +67,9 @@ For every **non-trivial** request (code/config/docs/skill changes, or ≥3 files
 2. **Plan first** — before any edit, create `implementation_plan.md` + `task.md` in `drafts/plans/<MMDDYY>_<n>_<status>/` with immutable IDs, exact files/interfaces and verification steps. Then **STOP** in the same turn — wait for owner approval.
 3. **Execute after approval** — implement exactly the approved plan; surface any deviation first. When executing a ticket in `docs/tickets/`, rename `open-… → doing-…` at start and `doing-… → done-…` only after green verification. **State lives in the filename — never change it by editing the body.**
 4. **Verify & repair** — run the gates relevant to scope; on failure, fix until all green; quote real command output — never claim success from memory.
-5. **Stop clean** — when verification is green, stop. **Do NOT commit or push unless the owner explicitly asks in that same turn.** A push/PR/merge request does **NOT** imply commit permission — ask first when changes are uncommitted.
-6. **Ambiguity guard** — the owner can force planning with "plan" / "follow the process", or force immediate action with "làm luôn" / "just do it".
+5. **QA & Audit Sign-Off** — before claiming completion for a larger milestone, trigger an independent review pass. Confirm every acceptance criterion has measurable evidence. Do not close a milestone based on judgement alone when a gate or artifact exists.
+6. **Stop clean** — when verification is green, stop. **Do NOT commit or push unless the owner explicitly asks in that same turn.** A push/PR/merge request does **NOT** imply commit permission — ask first when changes are uncommitted.
+7. **Ambiguity guard** — the owner can force planning with "plan" / "follow the process", or force immediate action with "làm luôn" / "just do it".
 
 # Commit Message Convention
 
@@ -91,9 +112,24 @@ For every **non-trivial** request (code/config/docs/skill changes, or ≥3 files
 | CI/test/ORM traps | `docs/ai-context/KNOWN_TRAPS.md` | — |
 | Skill selection / principles | `docs/ai-context/BEHAVIORAL_GUIDELINES.md` | — |
 
-**Declare:** the first line of every reply must be `Read: <file list>`.
+**Declare:** the first line of every reply must declare loaded context.
+
+- English: `Read: <file list>`
+- Non-English owner language: use the project-approved localized form, for example Vietnamese: `Đã đọc: <file list>`
 
 **Authority:** docs describe the **existing code**. When docs contradict code ⇒ **code is right, docs are wrong.**
+
+---
+
+# Optional Code Intelligence Safety
+
+Use this section only when the project has a code intelligence tool or equivalent symbol graph.
+
+- Before editing a function/class/method/symbol, run impact analysis and report the blast radius to the owner.
+- Escalate HIGH or CRITICAL risk before proceeding.
+- Never rename symbols with blind find-and-replace; use a rename operation that understands call sites.
+- Before committing, run the tool's changed-symbol/diff scope check and confirm only expected scope changed.
+- If the project has no code intelligence tool, mark this section `N/A` instead of weakening the rule.
 
 ---
 
