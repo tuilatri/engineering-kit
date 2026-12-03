@@ -37,6 +37,22 @@ it cannot be generic. Two options:
 
 General rules (commit convention, plan folder, Workflow Contract) live in AGENTS.md —
 reference them, never duplicate them here.
+
+## Activation Report (non-trivial tasks)
+
+For non-trivial tasks only, print one short block before implementation:
+
+```text
+📌 Activation Report
+- Rules: [loaded rules, or N/A]
+- Agent: [selected role]
+- Skills: [actually loaded skills, or N/A]
+- Workflow: [plan/debug/enhance/verify, or N/A]
+- Artifacts: implementation_plan.md ✅/⬜ | task.md ✅/⬜
+```
+
+Do not print this for questions, read-only inspections, or pure reports.
+Do not claim a resource that was not actually consulted.
 ```
 
 Keep the table to 3–6 rows; an empty router is worse than none.

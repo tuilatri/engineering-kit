@@ -1,6 +1,6 @@
 # Agent roles — {{PROJECT_NAME}}
 
-The 10 role files in this directory are ready to use — no copying needed.
+The base role files in this directory are ready to use — no copying needed.
 Fill in the per-role markers (each appears exactly once, in the role's
 "Verify (definition of done)" section, except where noted):
 
@@ -34,3 +34,16 @@ intentional fill-in marker.
 Delete roles you don't use; add domain-specific roles following the same
 frontmatter + section pattern (Required Reading / Owned Scope / Verify /
 Escalate / Never Do / Handover Format).
+
+### Optional Domain Role Pack
+
+For domain-heavy projects, copy only the needed cards from
+[`../docs/agents/domain-role-pack.md`](../docs/agents/domain-role-pack.md).
+
+Use them as a starting point, then fill these fields with your real project paths:
+
+- `Owned Scope` — directories that actually exist in this repo
+- `Verify` — real command or an explicit `N/A`
+- `Escalate` — project-specific failure conditions
+
+Domain roles are optional. Do not add a domain role just to have more roles.

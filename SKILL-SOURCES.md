@@ -26,8 +26,9 @@ layer (local/global) each lives in, and the triage status.
 | Seed triage pool (disabled as irrelevant/mature) | 11 | see below | MIT | local (pool) | DISABLED |
 | TDD dedupe | 2 (`tdd-workflow`, `test-driven-development`) | Antigravity / obra | — | local (pool) | DISABLED — `tdd` (mattpocock) is the active one |
 | GitNexus code-intelligence | 9 sub-skills | auto-provided by `npx gitnexus analyze` | — | tool-managed | NOT bundled — do not vendor |
+| engineering-kit v0.6.0 process skill | 1 (`verification-first`) | local kit custom | MIT | local | ACTIVE |
 
-Active total: **95 skill dirs** · pool: **13 dirs** · not bundled: gitnexus (9).
+Active total: **96 skill dirs** · pool: **13 dirs** · not bundled: gitnexus (9).
 
 ### Group members
 
@@ -36,6 +37,7 @@ Active total: **95 skill dirs** · pool: **13 dirs** · not bundled: gitnexus (9
 - **obra (3 active)**: verification-before-completion, writing-plans, systematic-debugging
 - **impeccable (1)**: impeccable
 - **Antigravity core (38)**: api-patterns, app-builder, architecture, bash-linux, behavioral-modes, brainstorming, clean-code, code-review-checklist, database-design, deployment-procedures, docker-expert, documentation-templates, frontend-design, game-development, geo-fundamentals, i18n-localization, lint-and-validate, mcp-builder, mobile-design, nestjs-expert, nextjs-best-practices, nodejs-best-practices, parallel-agents, performance-profiling, plan-writing, powershell-windows, prisma-expert, python-patterns, react-patterns, red-team-tactics, seo-fundamentals, server-management, tailwind-patterns, testing-patterns, typescript-expert, ui-ux-pro-max, vulnerability-scanner, webapp-testing
+- **engineering-kit v0.6.0 (1)**: verification-first
 - **Allowlisted content**: `ui-ux-pro-max/data/products.csv` + `data/ui-reasoning.csv` contain the design-aesthetic keyword "Cozy" in third-party dataset rows (upstream vocabulary, not a seed-project reference) — exempt from the seed-name grep gate.
 - **Pool (13)**: chief-of-staff, claude-handoff, grill-me, loop-me, scaffold-exercises, tdd-workflow, teach, test-driven-development, to-questionnaire, triage, writing-beats, writing-fragments, writing-shape
 

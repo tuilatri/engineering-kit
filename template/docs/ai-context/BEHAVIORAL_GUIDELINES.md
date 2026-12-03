@@ -6,7 +6,10 @@
 ## 1. Think Before Coding
 - State assumptions. If uncertain, ask.
 - Simplicity First. Surgical Changes.
+- **Plan Quality Gate**: a serious plan needs at least 3 independent angles, 3 blindspots, and explicit mitigations.
 ## 2. Goal-Driven Execution
+- Define done as measurable evidence, not “looks good”.
+- **Evidence Over Claims**: benchmarks, dashboards, notebooks, and reports must read real artifacts and show how they were produced.
 ## 3. Skill / Agent Auto-Selection
 
 Skills live in ONE folder: `.claude/skills/` (bundled, repo-local — provenance and
